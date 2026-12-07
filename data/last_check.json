@@ -1,9 +1,9 @@
 {
-  "ts": "2026-12-06T19:05:19Z",
-  "price": 3756.52,
+  "ts": "2026-12-07T01:25:19Z",
+  "price": 3744.44,
   "source": "binance.us-paxg",
   "all_sources": {
-    "binance.us-paxg": 3756.52,
+    "binance.us-paxg": 3744.44,
     "binance.com-paxg": null,
     "goldprice.org": null
   },
