@@ -1,11 +1,18 @@
 {
-  "ts": "2026-12-16T01:59:54Z",
-  "price": 3701.16,
+  "ts": "2026-12-16T13:24:34Z",
+  "price": 3682.92,
   "source": "binance.us-paxg",
   "all_sources": {
-    "binance.us-paxg": 3701.16,
-    "binance.com-paxg": 3673.96,
+    "binance.us-paxg": 3682.92,
+    "binance.com-paxg": null,
     "goldprice.org": null
   },
-  "fired": []
+  "fired": [
+    {
+      "name": "金价下破 3700",
+      "op": "below",
+      "level": 3700.0,
+      "price": 3682.92
+    }
+  ]
 }
