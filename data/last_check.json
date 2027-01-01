@@ -1,9 +1,9 @@
 {
-  "ts": "2027-01-01T12:19:14Z",
-  "price": 3546.11,
+  "ts": "2027-01-01T20:16:51Z",
+  "price": 3555.18,
   "source": "binance.us-paxg",
   "all_sources": {
-    "binance.us-paxg": 3546.11,
+    "binance.us-paxg": 3555.18,
     "binance.com-paxg": null,
     "goldprice.org": null
   },
@@ -12,7 +12,7 @@
       "name": "金价下破 3700",
       "op": "below",
       "level": 3700.0,
-      "price": 3546.11
+      "price": 3555.18
     }
   ]
 }
